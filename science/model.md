@@ -21,12 +21,12 @@ Each loss operator is $\sqrt{\gamma_i}|\mathrm{vac}\rangle\langle i|$ with $\gam
 For input $|0\rangle$ in the one-excitation block, the surviving amplitude $a$ and the density operator are
 
 $$
-\dot a=\bigl(-iH(t)-\operatorname{diag}(\gamma)/2\bigr)a,\qquad
+\dot a=\bigl(-iH(t)-\mathrm{diag}(\gamma)/2\bigr)a,\qquad
 \rho(t)=|a(t)\rangle\langle a(t)|+
 \bigl(1-\|a(t)\|^2\bigr)|\mathrm{vac}\rangle\langle\mathrm{vac}|.
 $$
 
-The evolution within the excitation block follows from the anticommutator in the master equation. Its lost trace appears in the vacuum block through the jump terms. With $p_i=|a_i|^2$ and $j_i=2\operatorname{Im}(\overline{a_{i+1}}g_i a_i)$, the continuity equation is
+The evolution within the excitation block follows from the anticommutator in the master equation. Its lost trace appears in the vacuum block through the jump terms. With $p_i=|a_i|^2$ and $j_i=2\mathrm{Im}(\overline{a_{i+1}}g_i a_i)$, the continuity equation is
 
 $$
 \dot p_i=j_{i-1}-j_i-\gamma_i p_i,\qquad
