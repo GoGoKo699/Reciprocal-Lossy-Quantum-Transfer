@@ -22,7 +22,7 @@ Suppose a single excitation starts at site $0$. Write $t_R$ for its complex tran
 ```math
 K_0=|0\rangle\langle 0|+t_R |1\rangle\langle 1|,
 \qquad
-K_1=\sqrt{1-\eta}\,|0\rangle\langle 1|.
+K_1=\sqrt{1-\eta} |0\rangle\langle 1|.
 ```
 
 The measurable arrival probability for an excited input is $\eta$. A vacuum–excitation coherence is multiplied by a complex factor of magnitude $\sqrt{\eta}$. A known output phase can be accounted for when interpreting that coherence. This operator-sum description specifies the channel on any input, including one entangled with a reference. [Model](../science/model.md)
@@ -32,7 +32,7 @@ The measurable arrival probability for an excited input is $\eta$. A vacuum–ex
 Let the protected endpoints be sites $0$ and $m+1$, with lossy sites $1$ through $m$ in between. The jump at interior site $i$ sends an excitation there to the vacuum at population rate $\gamma_i$. Restrict the density matrix to its one-excitation block. Jumps leave this block, so it evolves from a pure excited input as an unnormalized outer product $a(t)a(t)^\dagger$. Its amplitude vector satisfies
 
 ```math
-\dot a=-iH(t)a-\tfrac12\Gamma a,
+\dot a=-iH(t)a-\tfrac{1}{2}\Gamma a,
 \qquad
 \Gamma=\mathrm{diag}(0,\gamma_1,\ldots,\gamma_m,0).
 ```
@@ -49,7 +49,7 @@ With $j_i$ defined as current from site $i$ to site $i+1$, the population equati
 
 Here $\gamma_i=0$ at the endpoints, and external boundary currents are zero. Diagonal controls can affect the phases in the current but preserve its cap. Summing the population equation to the right of an internal cut removes all currents on that side. The net probability crossing the cut over the experiment then accounts for arrival, all downstream loss and any population still in the downstream interior.
 
-Write $I_i=\int p_i(t)\,dt$ for a site’s total exposure. Time-integrated Cauchy–Schwarz gives $|\int j_i\,dt|\le 2J_i\sqrt{I_i I_{i+1}}$. For $\eta>0$, set $x_i=I_i/\eta$, the exposure per unit of arrival probability. Dropping residual interior occupation gives the following necessary inequalities for internal bonds.
+Write $I_i=\int p_i(t) dt$ for a site’s total exposure. Time-integrated Cauchy–Schwarz gives $|\int j_i dt|\le 2J_i\sqrt{I_i I_{i+1}}$. For $\eta>0$, set $x_i=I_i/\eta$, the exposure per unit of arrival probability. Dropping residual interior occupation gives the following necessary inequalities for internal bonds.
 
 ```math
 1+\sum_{j=i+1}^{m}\gamma_j x_j
@@ -70,7 +70,7 @@ Take three interior sites, with hopping caps and population loss rates all equal
 
 At the first cut, $2\sqrt{x_1x_2}\le x_1+x_2$ gives $x_1-x_3\ge 1$. At the second, $2\sqrt{x_2x_3}\le x_2/2+2x_3$ gives $x_2+2x_3\ge 2$. Adding shows that $x_1+x_2+x_3\ge 3$. The profile $(4/3,4/3,1/3)$ saturates both inequalities, so $A_\star=4$.
 
-The construction below makes $25\%$ the supremum of arrival probability in this model. At that limiting yield, an input with equal vacuum and excitation amplitudes gives receiver excited-state population $1/8$ and off-diagonal magnitude $1/4$. These numbers distinguish the response of a qubit from the survival of a definite excitation. [Benchmarks](../science/benchmarks.md)
+The construction below makes 25% the supremum of arrival probability in this model. At that limiting yield, an input with equal vacuum and excitation amplitudes gives receiver excited-state population $1/8$ and off-diagonal magnitude $1/4$. These numbers distinguish the response of a qubit from the survival of a definite excitation. [Benchmarks](../science/benchmarks.md)
 
 ## Turn the optimal profile into pulses
 
