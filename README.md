@@ -7,14 +7,14 @@ Each nearest-neighbor hopping has a fixed magnitude cap. The bulk sites have kno
 ## Results
 
 - **Exact finite-chain yield.** Integrate the probability current across each lossy bond. The resulting second-order cone program uses one exposure variable per bulk site and supports unequal losses and hopping caps. A weak, stationary bulk profile with time-dependent endpoint exchange approaches the bound. [Theorem and pulses](science/exact-optimum.md)
-- **Finite-duration convergence.** A smooth envelope gives a yield gap of order $T^{-2}$ or smaller at fixed chain length. A matching bound holds when two neighboring internal cuts have positive optimal dual multipliers, including all odd bulk lengths and all uniform chains with at least three lossy sites. [Finite-duration analysis](science/finite-duration.md)
-- **Sharp loss rate with distance.** In a uniform chain with bulk population loss $\gamma$ and hopping cap $J$, the optimized yield has logarithmic attenuation $2\mathrm{asinh}(\gamma/(4J))$ per lossy site. A load–propagate–receive protocol reaches that exponent in time linear in length. The full exponent is known for each fixed linear deadline. [Distance and time](science/linear-time.md)
+- **Finite-duration convergence.** A smooth envelope gives a yield gap of order $`T^{-2}`$ or smaller at fixed chain length. A matching bound holds when two neighboring internal cuts have positive optimal dual multipliers, including all odd bulk lengths and all uniform chains with at least three lossy sites. [Finite-duration analysis](science/finite-duration.md)
+- **Sharp loss rate with distance.** In a uniform chain with bulk population loss $`\gamma`$ and hopping cap $`J`$, the optimized yield has logarithmic attenuation $`2\mathrm{asinh}(\gamma/(4J))`$ per lossy site. A load–propagate–receive protocol reaches that exponent in time linear in length. The full exponent is known for each fixed linear deadline. [Distance and time](science/linear-time.md)
 
 The receiver implements a qubit amplitude-damping channel on the vacuum–excitation encoding, up to a known phase. The arrival probability is the channel's excited-state survival. All preparation, transfer and waiting time counts. [Model and channel](science/model.md)
 
 ## Five-site benchmark
 
-Three lossy sites with $\gamma=J$ have optimal arrival probability $1/4$. The value agrees with an earlier ceiling for an augmented NMR control model. Here it is approached using only bounded reciprocal hoppings and two protected endpoints. Smooth overlapping pulses approach the optimum with a sharp quadratic inverse-time gap. [Exact calculation and baselines](science/benchmarks.md) · [Prior work](references/related-work.md)
+Three lossy sites with $`\gamma=J`$ have optimal arrival probability $`1/4`$. The value agrees with an earlier ceiling for an augmented NMR control model. Here it is approached using only bounded reciprocal hoppings and two protected endpoints. Smooth overlapping pulses approach the optimum with a sharp quadratic inverse-time gap. [Exact calculation and baselines](science/benchmarks.md) · [Prior work](references/related-work.md)
 
 ## Learn the project
 

@@ -18,7 +18,7 @@ Starting from M01, account for the other sites and baths in the channel environm
 
 ### M03 · How does excitation loss affect a superposition?
 
-Starting from M02, distinguish the receiver population factor $\eta$ from the coherence factor $\sqrt{\eta}$. Translate the textbook decay probability $p$ to $\eta=1-p$ and include the phase of the transfer amplitude. [Preskill §3.4.3](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=31) · [Model](../science/model.md)
+Starting from M02, distinguish the receiver population factor $`\eta`$ from the coherence factor $`\sqrt{\eta}`$. Translate the textbook decay probability $`p`$ to $`\eta=1-p`$ and include the phase of the transfer amplitude. [Preskill §3.4.3](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=31) · [Model](../science/model.md)
 
 ### M04 · What if the input qubit has a reference?
 
@@ -34,7 +34,7 @@ Combine M01 and M05 to explain why number-conserving exchange preserves the one-
 
 ### M07 · Why does the amplitude equation contain half the loss rate?
 
-Use M05–M06 to derive the contribution $-\gamma_i/2$ to the amplitude derivative from the Lindblad anticommutator. Squaring the amplitude recovers the population loss rate $\gamma_i$. [Preskill §3.5.2](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=35) · [Model](../science/model.md)
+Use M05–M06 to derive the contribution $`-\gamma_i/2`$ to the amplitude derivative from the Lindblad anticommutator. Squaring the amplitude recovers the population loss rate $`\gamma_i`$. [Preskill §3.5.2](https://www.preskill.caltech.edu/ph219/chap3_15.pdf#page=35) · [Model](../science/model.md)
 
 ### M08 · How does a decaying vector represent an unconditional probability?
 
@@ -42,7 +42,7 @@ Combine M06–M07 to recognize its outer product as the one-excitation block of 
 
 ### M09 · What sets the largest current across a bond?
 
-Use M08 to express bond current through the relative phase and the populations of its two sites. Explain why a hopping cap $J_i$ bounds its magnitude by twice $J_i$ times the geometric mean of those populations. [Model](../science/model.md)
+Use M08 to express bond current through the relative phase and the populations of its two sites. Explain why a hopping cap $`J_i`$ bounds its magnitude by twice $`J_i`$ times the geometric mean of those populations. [Model](../science/model.md)
 
 ### M10 · How do site energies enter the transfer problem?
 
