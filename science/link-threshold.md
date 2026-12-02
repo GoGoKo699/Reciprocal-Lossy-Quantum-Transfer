@@ -6,7 +6,7 @@ Let $`d=\sqrt{5}`$, $`P=(d+1)/(d-1)`$, and $`J_* = d/2`$. For each fixed choice 
 
 | Central cap | Gap to the unrestricted-time optimum |
 | --- | --- |
-| $`J_{\text{c}}<J_*`$ | $`\Theta(T^{-2})`$ |
+| $`J_{\text{c}}\lt J_*`$ | $`\Theta(T^{-2})`$ |
 | $`J_{\text{c}}=J_*`$ | $`\Theta(T^{-4})`$ |
 | $`J_{\text{c}}>J_*`$ | Between $`c_1 e^{-C_1 T}`$ and $`C_2 e^{-c_2 T}`$, with positive constants |
 
@@ -47,7 +47,7 @@ The last term is nonnegative. Integrating the resulting lower bound on $`b'`$ fo
 ```math
 2x u_3'\le f_2 b+f_3(u_3-r_3u_4).
 ```
-Starting from $`u_3(0)=0`$, the preceding bounds yield $`\lVert u_3\rVert_\infty\le C T^{3/2}\sqrt{\delta}`$ and $`\int_0^T p_3(t)\,dt\le C T^4\delta`$. But the net current across the center is at least $`\eta`$, and Cauchy–Schwarz with $`\int_0^T p_2(t)\,dt\le1`$ gives $`\int_0^T p_3(t)\,dt\ge \eta^2/(4J_*^2)`$. If $`\eta\ge \eta_*/2`$, this forces $`\delta\ge c/T^4`$. The same bound after adjustment of the constant is immediate for $`\eta<\eta_*/2`$. The argument permits arbitrary complex hoppings, reversals of the currents, and diagonal controls.
+Starting from $`u_3(0)=0`$, the preceding bounds yield $`\lVert u_3\rVert_\infty\le C T^{3/2}\sqrt{\delta}`$ and $`\int_0^T p_3(t)\,dt\le C T^4\delta`$. But the net current across the center is at least $`\eta`$, and Cauchy–Schwarz with $`\int_0^T p_2(t)\,dt\le1`$ gives $`\int_0^T p_3(t)\,dt\ge \eta^2/(4J_*^2)`$. If $`\eta\ge \eta_*/2`$, this forces $`\delta\ge c/T^4`$. The same bound after adjustment of the constant is immediate for $`\eta\lt\eta_*/2`$. The argument permits arbitrary complex hoppings, reversals of the currents, and diagonal controls.
 
 ## A shaped pulse attains the fourth-order gap
 
