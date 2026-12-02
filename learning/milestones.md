@@ -108,7 +108,7 @@ Starting from M19–M22, interpret the interior as a stable linear system. Compa
 
 ### M25 · When is the quadratic approach to the optimum sharp?
 
-Use M24 to explain how the first-order correction cancels in the flux integral for an envelope vanishing at both ends. Then follow the converse from two adjacent positively weighted cuts through the bound on growth of their shared site's population. [Finite-duration pulses](../science/finite-duration.md)
+Use M24 to explain how the first-order correction cancels in the flux integral for an envelope vanishing at both ends. Then follow the converse from two adjacent positively weighted cuts through the bound on growth of their shared site's population. In the four-lossy-site example, explain how the center can be tight with zero dual weight and how the two priced cuts then penalize the second derivative of the drive envelope. [Finite-duration pulses](../science/finite-duration.md) · [Link threshold](../science/link-threshold.md)
 
 ### M26 · What does a reproducible finite-chain example demonstrate?
 
@@ -128,4 +128,4 @@ Combine M12 and M28 to follow load, uniform propagation and unload on a long hom
 
 ### M30 · Which control question does each result answer?
 
-Synthesize M17–M29. Use the cone program for the optimum on a fixed heterogeneous chain, the shaped pulses for its approach with time and the uniform-chain exponent for length scaling at a linear deadline. Identify which assumptions and limiting operations each statement uses. [Exact optimum](../science/exact-optimum.md) · [Finite-duration pulses](../science/finite-duration.md) · [Linear-time attenuation](../science/linear-time.md)
+Synthesize M17–M29. Use the cone program for the optimum on a fixed heterogeneous chain, the shaped pulses for its approach with time and the uniform-chain exponent for length scaling at a linear deadline. Identify which assumptions and limiting operations each statement uses. Compare the three charged deadlines for a fixed gap below, at, and above the central hopping threshold. [Link threshold](../science/link-threshold.md) · [Exact optimum](../science/exact-optimum.md) · [Finite-duration pulses](../science/finite-duration.md) · [Linear-time attenuation](../science/linear-time.md)

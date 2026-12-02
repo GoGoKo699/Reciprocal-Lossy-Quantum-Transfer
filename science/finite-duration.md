@@ -185,7 +185,7 @@ For unit downstream flux, let `u,v` be the left and right exposures in one unifo
 v = 1/d,  u = A_pair/d,  A_pair = (d+γ)/(d−γ).
 ```
 
-The incoming flux of a dimer with downstream flux `C` is `A_pair C`. Two neighboring dimers therefore have exposure vectors `C A_pair (u,v)` on the left and `C(u,v)` on the right. Their connecting bond requires flux `C A_pair`. Its maximum permitted flux at these exposures is `2J C√(A_pair vu)=2J C u`, a fraction `2J/d<1` of the requirement. This contradicts feasibility of the original even constraint and proves the claim. For heterogeneous chains with no adjacent positive multipliers, this proof supplies no matching rate.
+The incoming flux of a dimer with downstream flux `C` is `A_pair C`. Two neighboring dimers therefore have exposure vectors `C A_pair (u,v)` on the left and `C(u,v)` on the right. Their connecting bond requires flux `C A_pair`. Its maximum permitted flux at these exposures is `2J C√(A_pair vu)=2J C u`, a fraction `2J/d<1` of the requirement. This contradicts feasibility of the original even constraint and proves the claim. For a chain of four lossy sites with equal losses and equal outer internal caps, the [central-link threshold](link-threshold.md) resolves two further regimes when the positive multipliers occupy disjoint pairs.
 
 ## Reproduce the shaped pulse
 

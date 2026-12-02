@@ -7,6 +7,7 @@
 - [Model and receiver channel](science/model.md) — loss convention, current, admissible controls and reference-compatible amplitude damping.
 - [Exact finite-chain optimum](science/exact-optimum.md) — convex program, unrestricted-control converse, capped stationary-profile realization and two-site reduction.
 - [Finite duration](science/finite-duration.md) — smooth-pulse convergence and a matching lower bound with adjacent positive cut multipliers.
+- [Link threshold](science/link-threshold.md) — quadratic, quartic, and exponential deadline regimes for the four-lossy-site bulk.
 - [Linear-time attenuation](science/linear-time.md) — time-dependent bound, uniform-chain exponent and explicit propagating pulse.
 - [Benchmarks](science/benchmarks.md) — exact five-site calculation and matched comparison with sequential hopping.
 - [Related work](references/related-work.md) — optimal coherent population transfer, integrated Gram relaxation, and steady two-port impedance matching.
@@ -17,4 +18,5 @@
 - [Milestones](learning/milestones.md) — 30 ordered targets for understanding the project.
 - [Exact-profile check](verification/exact_profile.py) — deterministic cone and pulse simulation checks.
 - [Smooth-drive check](verification/finite_duration.py) — time-domain convergence.
+- [Threshold check](verification/link_threshold.py) — full six-site trajectories, charged preparation and cap checks.
 - [Linear-deadline check](verification/linear_deadline.py) — open-boundary propagator and asymptotic checks.

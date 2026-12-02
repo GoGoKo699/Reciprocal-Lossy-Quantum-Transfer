@@ -8,6 +8,7 @@ Each nearest-neighbor hopping has a fixed magnitude cap. The bulk sites have kno
 
 - **Exact finite-chain yield.** Integrate the probability current across each lossy bond. The resulting second-order cone program uses one exposure variable per bulk site and supports unequal losses and hopping caps. A weak, stationary bulk profile with time-dependent endpoint exchange approaches the bound. [Theorem and pulses](science/exact-optimum.md)
 - **Finite-duration convergence.** A smooth envelope gives a yield gap of order $`T^{-2}`$ or smaller at fixed chain length. A matching bound holds when two neighboring internal cuts have positive optimal dual multipliers, including all odd bulk lengths and all uniform chains with at least three lossy sites. [Finite-duration analysis](science/finite-duration.md)
+- **A threshold in the required deadline.** On a chain of four unit-loss interior sites, increasing the cap of the central hopping changes the finite-time gap from $`\Theta(T^{-2})`$ to $`\Theta(T^{-4})`$ at $`J_{\text{c}}=\sqrt{5}/2`$, then to exponential decay above that cap. The proof and pulses charge preparation under fixed endpoint hopping caps. [Link threshold](science/link-threshold.md)
 - **Sharp loss rate with distance.** In a uniform chain with bulk population loss $`\gamma`$ and hopping cap $`J`$, the optimized yield has logarithmic attenuation $`2\mathrm{asinh}(\gamma/(4J))`$ per lossy site. A load–propagate–receive protocol reaches that exponent in time linear in length. The full exponent is known for each fixed linear deadline. [Distance and time](science/linear-time.md)
 
 The receiver implements a qubit amplitude-damping channel on the vacuum–excitation encoding, up to a known phase. The arrival probability is the channel's excited-state survival. All preparation, transfer and waiting time counts. [Model and channel](science/model.md)
@@ -26,8 +27,9 @@ The educational anchor is **John Preskill's *Quantum Information* lecture notes,
     python3 verification/exact_profile.py
     python3 verification/finite_duration.py
     python3 verification/linear_deadline.py
+    python3 verification/link_threshold.py
 
-The scripts check the cone optimum and its pulse realization, the smooth-drive convergence, and the open-chain propagator and attenuation law. The analytic arguments cover arbitrary admissible controls within the stated model.
+The scripts check the cone optimum and its pulse realization, the smooth-drive convergence, the central-link threshold, and the open-chain propagator and attenuation law. The analytic arguments cover arbitrary admissible controls within the stated model.
 
 ## Purpose and contact
 
