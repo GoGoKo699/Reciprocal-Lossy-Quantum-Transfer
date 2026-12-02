@@ -62,6 +62,8 @@ where $`B_{\rm d}`$ is the real tridiagonal generator on sites $`1,\ldots,m+1`$,
 
 The preparation fits the source cap and costs finite fixed time, with source population $`1-O(\epsilon^2)`$ at its end. The transfer stage spends this population down to a floor of order $`\epsilon^2`$. The receiver acquires a fraction $`1/A`$ of the spent population, so its yield approaches $`1/A`$ with error $`O(\epsilon^2)`$ and duration $`O(\epsilon^{-2})`$ for the fixed chain. This establishes achievability at the program optimum. The [finite-duration construction](finite-duration.md) improves the fixed-chain gap using a smooth drive.
 
+The [central-link threshold](link-threshold.md) uses two copies of the two-site optimum to distinguish three finite-deadline regimes in a chain of four lossy sites.
+
 ## Two lossy sites
 
 For $`m=2`$, put $`\kappa=\gamma_1\gamma_2/(4J_1^2)`$. Optimizing over $`s=\gamma_2 x_2`$ reduces the cost to $`1+2\kappa+\kappa/s+(1+\kappa)s`$. Hence

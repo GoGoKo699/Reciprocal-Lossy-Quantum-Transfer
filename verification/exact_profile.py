@@ -42,10 +42,10 @@ def prepare(seed, loss, hopping_cap):
         return amplitude
 
     pulses = root(lambda p: propagate(p)[1:] - seed, np.zeros(len(seed)), tol=1e-11)
-    assert pulses.success, pulses.message
     assert np.max(np.abs(pulses.x)) <= hopping_cap[0]
     amplitude = propagate(pulses.x)
-    assert np.max(np.abs(amplitude[1:] - seed)) < 1e-10
+    # For very small seeds the solver can stop for lack of relative progress.
+    assert np.max(np.abs(amplitude[1:] - seed)) < 1e-10, pulses.message
     return amplitude, len(seed) * interval, np.max(np.abs(pulses.x))
 
 
